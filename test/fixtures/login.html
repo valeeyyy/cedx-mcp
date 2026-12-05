@@ -1,0 +1,8 @@
+<html><body><div id="app">
+<div class="text-white" id="login-message">Use your CEdX account to log in</div>
+<form method="post" action="https://student.ciputra.ac.id/front/authenticate" id="login-form" @submit.prevent="attempt_login">
+  <input type="hidden" name="stc" value="0123456789abcdef0123456789abcdef">
+  <input type="text" name="username" required>
+  <input :type="show_password ? 'text' : 'password'" name="password" required>
+  <button type="submit">Sign In</button>
+</form></div></body></html>

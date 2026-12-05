@@ -1,0 +1,8 @@
+{"book_name":[{"id":"room-a","name":"Collaboration Room (A225A)","item_capacity":"8","day_limit_std":"1","slot_max_std":"2"}],
+ "data_booking_filter":[{"booking_id":"b1","book_date":"2026-12-07","slot_start":"2","slot_end":"4","DAY":"1","trx_no":"UC-1","need":"Kerja kelompok"},
+                        {"booking_id":"b2","book_date":"2026-12-08","slot_start":"1","slot_end":"2","DAY":"2","trx_no":"UC-2","need":"Hari lain"}],
+ "data_booking_warning":[{"booking_id":"b3","book_date":"2026-12-07","slot_start":"5","slot_end":"6","DAY":"1","trx_no":"UC-3","need":"Menunggu approval"}],
+ "data_booking_excel":[{"days":"1","slot_start":"1","slot_end":"2","need":"Kelas pagi"}],
+ "data_slot":[{"slot_no":"1","slot_time":"07:30:00"},{"slot_no":"2","slot_time":"08:20:00"},{"slot_no":"3","slot_time":"09:10:00"},{"slot_no":"4","slot_time":"10:00:00"},{"slot_no":"5","slot_time":"10:50:00"}],
+ "data_date":["2026-12-07"],
+ "is_employee":{"is_employee":0,"slot_max_std":"2","slot_max_date_std":"1"}}

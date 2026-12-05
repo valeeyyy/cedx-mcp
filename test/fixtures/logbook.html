@@ -1,0 +1,16 @@
+<form id="logbook_form" action="" method="POST">
+<input type="hidden" name="stc" value="cccccccccccccccccccccccccccccccc">
+<div class="form-group row" id="row_period"><label class="control-label col-sm-2">Period</label><div class="col-sm-10">2026-1 (Odd)</div></div>
+<select name="class_id" id="class_id"><option value=""></option><option value="class-1">IMT01504101 Basic Programming - A (Response / SGD / Tuesday, 07:30:00 - 10:00:00)</option></select>
+<select name="slot_start" id="slot_start"><option value=""></option><option value="1">07:30:00</option><option value="2">08:20:00</option><option value="3">09:10:00</option><option value="4">10:00:00</option></select>
+<select name="slot_end" id="slot_end"><option value=""></option><option value="1">07:30:00</option><option value="2">08:20:00</option><option value="3">09:10:00</option><option value="4">10:00:00</option></select>
+<select name="media" id="media"><option value=""></option><option value="01">Zoom</option><option value="07">Tatap Muka (Offline)</option><option value="06">Other</option></select>
+<input id="point_url" name="point_url" type="text" value="">
+</form>
+<table class="table"><thead><tr><th>Transaction No.</th><th>Subject</th><th>Log</th><th>Media</th><th>Activity</th><th>Attachment</th><th>Status</th></tr></thead>
+<tbody>
+<tr> <td>UC-26090015</td> <td>IMT01504101 - Basic Programming<br>Response / SGD - A<br>(Tuesday / 07:30:00 - 10:00:00)</td> <td>15 Sep 2026<br>07:30:00 - 10:00:00</td> <td>Tatap Muka (Offline)</td> <td>lab week 1</td> <td align="center"> <a class="btn" href="https://student.ciputra.ac.id/index.php/file/get/sis/student_assistant/x.jpeg" target="_blank"></a> </td> <td>Final Approve</td> </tr>
+</tbody></table>
+<script> $('.mydatetype').datetimepicker({ format: "YYYY-MM-DD", maxDate: "2026-12-05", daysOfWeekDisabled: [0, 6] }); </script>
+<div class="sr-only"><form target="uploadFrame" class="d-none" id="_form_point_url" method="post" action="https://student.ciputra.ac.id/student_assistant/upload_file/user-uuid_20261205161013" enctype="multipart/form-data"> <input type="file" name="_inp_point_url" id="_inp_point_url" class="_upload_ajax" maxsize="2"> </form>
+<script> default_upload_max_size = 2; </script></div>

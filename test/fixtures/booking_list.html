@@ -1,0 +1,12 @@
+<div id="app">
+<select id="dest_cos_id" name="dest_cos_id"><option value="cos-1" selected="selected">Universitas Ciputra Surabaya</option></select>
+<form id="form_booking">
+<input name="stc" value="aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa" type="hidden" id="stc">
+<input name="cek_klik" value="0" type="hidden" id="cek_klik">
+<select name="title_id" id="title_id"><option value="title-sa" selected="selected">BAA Student Assistant</option><option value="title-s1">Student S1</option></select>
+<select name="purpose_code" id="purpose_code"><option value="" selected="selected">- Select Purpose -</option><option value="A">Lecture (Class, Exam, Consultation, Mentoring)</option><option value="C">Student Activity (Meeting, Competition, Commitee, etc)</option><option value="XXX">Other</option></select>
+</form></div>
+<script>
+const app = new Vue({ data: { modal_booking: { title: '', title_os: {"title-sa":"os-sa", "title-s1":"os-s1"}, loading: false } },
+ methods: { submit_booking: function() { $.ajax({ type: 'POST', url: "https://student.ciputra.ac.id/index.php/booking/submit_booking", data: { data_booking : data_booking, stc : 'bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb', flagSubmit : 'W', } }); } } });
+</script>

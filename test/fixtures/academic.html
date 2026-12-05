@@ -1,0 +1,14 @@
+<html><body><small class="text-theme pp_name text-truncate fw-medium">Hi, Budi Santoso</small>
+<script>tigerpool.user_name = 'Budi Santoso';</script>
+<script type="text/javascript">
+    var curtab = '';
+    function load_tab(tab, dataAdd) {
+        var dt = {
+            reg: '00000000-1111-2222-3333-444444444444',
+            major_code: 'IMT',
+            std_year: '2025',
+            flag: 'stu'
+        };
+        $.ajax({ url: "https://student.ciputra.ac.id/index.php/student_info/get_tab_" + tab, type: "POST", data: dt });
+    }
+</script></body></html>
